@@ -1,0 +1,93 @@
+@import url("https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&display=swap");
+@import "tw-animate-css";
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+  --background: #070707;
+  --foreground: #f3f3f3;
+  --card: #0f0f0f;
+  --card-foreground: #f3f3f3;
+  --popover: #0f0f0f;
+  --popover-foreground: #f3f3f3;
+  --primary: #00e87b;
+  --primary-foreground: #03110a;
+  --secondary: #1a1a1a;
+  --secondary-foreground: #f3f3f3;
+  --muted: #141414;
+  --muted-foreground: #aaaaaa;
+  --accent: #0f2519;
+  --accent-foreground: #e8fff4;
+  --destructive: #b91c1c;
+  --border: #1e1e1e;
+  --input: #171717;
+  --ring: #00e87b;
+  --radius: 0.5rem;
+}
+
+html,
+body,
+#root {
+  min-height: 100vh;
+  background: #000000;
+  color: #ffffff;
+}
+
+body {
+  margin: 0;
+  font-family: "Instrument Sans", sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: -0.01em;
+}
+
+.section-shell {
+  width: 100%;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding-left: 24px;
+  padding-right: 24px;
+}
+
+.section-space {
+  padding-top: 72px;
+  padding-bottom: 72px;
+}
+
+.eyebrow {
+  margin-bottom: 16px;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 11px;
+  line-height: 1;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  color: #6a6a6a;
+}
+
+.section-title {
+  font-family: "Instrument Serif", serif;
+  font-size: 32px;
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+  color: #f4f4f5;
+}
+
+.mono {
+  font-family: "JetBrains Mono", monospace;
+}
+
+@media (min-width: 768px) {
+  .section-shell {
+    padding-left: 40px;
+    padding-right: 40px;
+  }
+
+  .section-space {
+    padding-top: 96px;
+    padding-bottom: 96px;
+  }
+
+  .section-title {
+    font-size: 40px;
+  }
+}
